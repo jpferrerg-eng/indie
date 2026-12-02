@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cinco canciones inéditas · Juan Ferrer</title>
+<meta name="description" content="Cinco canciones inéditas con demo, letra y registro de propiedad intelectual.">
+<meta name="theme-color" content="#14202b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14202b;--cream:#f6f1e9;--card:#fffdf9;--acc:#c8553d;--teal:#1f5f5b;--mut:#5b6670;--line:#e4dccf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h4{font-family:Fraunces,Georgia,serif;font-weight:600;margin:0}
+header{background:var(--ink);color:#fff;padding:calc(56px + env(safe-area-inset-top)) 22px 48px;text-align:center}
+.eye{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#e9b8a9;margin:0 0 14px}
+h1{font-size:clamp(2rem,9vw,3.2rem);line-height:1.1;font-weight:400}h1 i{color:#e9b8a9}
+header p.l{max-width:34rem;margin:18px auto 0;color:#cfd6dc}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:10px;padding:10px;padding-top:calc(10px + env(safe-area-inset-top));background:rgba(246,241,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--ink);font-weight:600;border:1px solid var(--line);background:var(--card)}
+nav a:active{background:var(--acc);color:#fff}
+main{max-width:640px;margin:0 auto;padding:26px 16px 10px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.95rem;color:var(--mut);margin-bottom:22px}.how b{color:var(--ink)}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 20px 22px;margin-bottom:22px;box-shadow:0 6px 24px rgba(20,32,43,.06)}
+.num{font-family:Fraunces,serif;font-size:.95rem;color:var(--acc);letter-spacing:.15em}
+.card h2{font-size:1.9rem;line-height:1.15;margin:4px 0 6px}.sub{margin:0 0 14px;color:var(--mut)}
+.nota{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:99px;background:#e3efed;color:var(--teal);font-size:.85rem;font-weight:600}
+.player iframe{width:100%;height:80px;border:0;border-radius:12px;background:#000;display:block}
+.alt{display:block;margin:8px 0 16px;font-size:.82rem;color:var(--mut)}
+details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:16px}
+summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:600;color:var(--teal);display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.4rem;line-height:1}details[open] summary::after{content:"−"}
+.lyr{padding:0 0 12px}.sec{margin-bottom:18px}.sec h4{font-size:.78rem;font-family:Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
+.sec p{margin:0;font-family:Fraunces,Georgia,serif;font-size:1.05rem;line-height:1.65}.sec em{font-style:italic;color:var(--teal);font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 16px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;text-align:center}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+footer{background:var(--ink);color:#fff;text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom));margin-top:20px}
+.ia{max-width:30rem;margin:0 auto 26px;padding:12px 16px;border:1px solid #3a4856;border-radius:12px;color:#e9b8a9;font-size:.9rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+footer h3{font-family:Fraunces,serif;font-weight:400;font-size:1.5rem;margin:0 0 14px}
+.ct{display:flex;flex-direction:column;align-items:center;gap:10px}
+.ct a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:1.05rem;padding:10px 18px;border:1px solid #3a4856;border-radius:99px;min-height:46px}
+.ct svg{width:20px;height:20px;fill:none;stroke:#e9b8a9;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+header{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% -10%,#2f5d62 0,transparent 55%),radial-gradient(90% 80% at 0% 100%,#7a3a2e 0,transparent 55%),#14202b}
+header::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 120%,transparent 0 34px,rgba(255,255,255,.04) 35px 36px);pointer-events:none}
+header>*{position:relative}
+.eq{display:flex;justify-content:center;align-items:flex-end;gap:5px;height:44px;margin:0 auto 22px}
+.eq i{width:5px;border-radius:3px;background:linear-gradient(#e9b8a9,#c8553d);animation:eq 1.2s ease-in-out infinite;height:30%}
+.eq i:nth-child(2){animation-delay:-.2s}.eq i:nth-child(3){animation-delay:-.5s}.eq i:nth-child(4){animation-delay:-.8s}.eq i:nth-child(5){animation-delay:-.35s}.eq i:nth-child(6){animation-delay:-.65s}.eq i:nth-child(7){animation-delay:-.1s}
+@keyframes eq{0%,100%{height:25%}50%{height:100%}}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:26px}
+.chips span{padding:7px 14px;border:1px solid rgba(255,255,255,.22);border-radius:99px;font-size:.82rem;color:#e8edf1;background:rgba(255,255,255,.06)}
+nav a{transition:.2s}nav a.on{background:var(--ink);color:#fff;border-color:var(--ink);transform:scale(1.1)}
+.card{overflow:hidden;padding-top:30px;border-radius:24px}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--a),transparent)}
+.num{position:absolute;right:14px;top:-6px;font-family:Fraunces,serif;font-size:5.6rem;font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--a);opacity:.28;pointer-events:none}
+.card h2{font-size:2.1rem;position:relative}
+.sub{position:relative;max-width:88%}
+.nota{background:color-mix(in srgb,var(--a) 14%,#fff);color:var(--a)}
+.player{padding:6px;border-radius:16px;background:linear-gradient(135deg,var(--a),#14202b)}
+.player iframe{border-radius:11px}
+summary{color:var(--a)}
+.sec{padding-left:14px;border-left:2px solid var(--line)}
+.sec h4{color:var(--a)}
+.sec.coro{border-left:3px solid var(--a);background:color-mix(in srgb,var(--a) 7%,transparent);padding:10px 14px;border-radius:0 12px 12px 0}
+.sec em{color:var(--a)}
+.btn{background:linear-gradient(135deg,var(--a),#14202b)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+footer{background:radial-gradient(100% 120% at 50% 0,#2f5d62 0,transparent 60%),#14202b}
+.ct a{background:rgba(255,255,255,.07)}
+@media(prefers-reduced-motion:reduce){.eq i{animation:none}.reveal{opacity:1;transform:none;transition:none}}
+.play{display:flex;align-items:center;gap:14px;padding:14px 16px;margin-bottom:16px;border-radius:16px;background:linear-gradient(135deg,var(--a),#14202b);color:#fff;text-decoration:none;min-height:72px}
+.pb{flex:none;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.pb svg{width:22px;height:22px;fill:var(--a);margin-left:3px}
+.pt{flex:1;display:flex;flex-direction:column;line-height:1.3}.pt b{font-size:1.05rem}.pt small{opacity:.8;font-size:.78rem}
+.bars{display:flex;align-items:flex-end;gap:3px;height:24px}.bars i{width:3px;border-radius:2px;background:#fff;opacity:.7;height:40%}
+.bars i:nth-child(2){height:80%}.bars i:nth-child(3){height:55%}.bars i:nth-child(4){height:100%}.bars i:nth-child(5){height:35%}
+.play:active{transform:scale(.98)}
+
+.ia{max-width:none;margin:30px auto 0;padding:0;border:0;border-radius:0;color:#8e9ba6;font-size:.72rem;font-weight:400;letter-spacing:.02em;text-transform:none}
+body{background:radial-gradient(60% 30% at 0% 18%,rgba(217,154,43,.16),transparent),radial-gradient(60% 30% at 100% 45%,rgba(122,79,160,.13),transparent),radial-gradient(60% 30% at 0% 75%,rgba(31,95,91,.14),transparent),radial-gradient(60% 30% at 100% 95%,rgba(47,111,176,.13),transparent),var(--cream)}
+header{background:radial-gradient(70% 80% at 90% 0,rgba(217,154,43,.55),transparent 60%),radial-gradient(70% 90% at 5% 100%,rgba(200,85,61,.65),transparent 60%),radial-gradient(60% 70% at 50% 120%,rgba(122,79,160,.55),transparent 60%),radial-gradient(80% 60% at 100% 100%,rgba(47,111,176,.5),transparent 60%),#14202b}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,#c8553d 0 20%,#d99a2b 20% 40%,#1f5f5b 40% 60%,#7a4fa0 60% 80%,#2f6fb0 80%)}
+h1 i{background:linear-gradient(90deg,#ffd9a0,#ff9d86,#d9b3ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.eq i{background:linear-gradient(#ffd9a0,#ff7a5c)}.eq i:nth-child(even){background:linear-gradient(#d9b3ff,#7a4fa0)}
+nav a{color:var(--a);border:2px solid var(--a)}nav a.on{background:var(--a);color:#fff;border-color:var(--a)}
+.card{background:linear-gradient(180deg,color-mix(in srgb,var(--a) 9%,#fffdf9),#fffdf9 55%);border-color:color-mix(in srgb,var(--a) 28%,var(--line));box-shadow:0 10px 30px color-mix(in srgb,var(--a) 16%,transparent)}
+.num{opacity:.4}.card h2{color:color-mix(in srgb,var(--a) 55%,var(--ink))}
+.chips span{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.12)}
+footer{background:radial-gradient(70% 90% at 0 0,rgba(200,85,61,.5),transparent 60%),radial-gradient(70% 90% at 100% 100%,rgba(47,111,176,.5),transparent 60%),radial-gradient(60% 80% at 50% 50%,rgba(122,79,160,.35),transparent 70%),#14202b}
+.how{border-left:4px solid #d99a2b}
+.ia{display:inline-block;margin:30px auto 0;padding:7px 16px;border:1px solid rgba(255,255,255,.28);border-radius:99px;background:rgba(255,255,255,.08);color:#f1d9cf;font-size:.9rem;font-weight:500;letter-spacing:.02em}
+</style></head><body>
+<header><div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="eye">Canciones inéditas</p><h1>Cinco canciones<br>para <i>tu voz</i></h1>
+<p class="l">Cada tema incluye el demo en audio, la letra completa y su registro de propiedad intelectual.</p><div class="chips"><span>5 canciones</span><span>Demo en audio</span><span>Letra completa</span><span>Registro de autoría</span></div></header>
+<nav aria-label="Canciones"><a href="#c1" style="--a:#c8553d">1</a><a href="#c2" style="--a:#d99a2b">2</a><a href="#c3" style="--a:#1f5f5b">3</a><a href="#c4" style="--a:#7a4fa0">4</a><a href="#c5" style="--a:#2f6fb0">5</a></nav>
+<main><div class="how"><b>Cómo usar esta página:</b> pulsa ▶ para escuchar el demo, «Ver letra» para leerla y el botón inferior para consultar el registro de propiedad intelectual de cada canción.</div>
+<article class="card reveal" id="c1" style="--a:#c8553d"><span class="num">01</span><h2>Tu encuentro</h2><p class="sub">Una canción de amor con superstición, humor y ternura.</p>
+<a class="play" href="https://drive.google.com/file/d/1GX5qoQ5ilx36YTzTttuf4KL8P1O9EgEL/view" target="_blank" rel="noopener" aria-label="Escuchar el demo de Tu encuentro"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pt"><b>Escuchar el demo</b><small>Se abre el audio en Google Drive</small></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+<details><summary>Ver letra</summary><div class="lyr"><div class="sec"><h4>Estrofa 1</h4><p>Cuando voy a tu encuentro<br>Cruzo los dedos y enciendo velas<br>Descarto los martes trece<br>No paso debajo de escaleras</p></div><div class="sec"><h4>Estrofa 2</h4><p>Cuando voy a tu encuentro<br>No digo a nadie aunque lo sepan<br>Llevo el corazón contento<br>Y limpio de heridas viejas</p></div><div class="sec coro"><h4>Coro</h4><p>Y mira que no soy supersticioso<br>Planificado o ambicioso<br>Solo busco el amor<br>Escucha y tal vez me quede corto<br>Un encuentro de nosotros<br>En mi vida es lo mejor<br>Escucha, puede que me quede corto<br>Cada encuentro de nosotros<br>Es mejor que el anterior</p></div><div class="sec"><h4>Estrofa 3</h4><p>Cuando voy a tu encuentro<br>Olvido todo mi estrés<br>Despierto y al tocar el suelo<br>Son derechos mis pies</p></div><div class="sec"><h4>Estrofa 4</h4><p>Cuando voy a tu encuentro<br>Quiero mirar tu piel que brilla<br>Como luna en las maderas<br>De un quieto barco en la orilla</p></div><div class="sec coro"><h4>Coro</h4><p>Y mira que no soy supersticioso<br>Planificado o ambicioso<br>Solo busco el amor<br>Escucha y tal vez me quede corto<br>Un encuentro de nosotros<br>En mi vida es lo mejor<br>Escucha, puede que me quede corto<br>Cada encuentro de nosotros<br>Es mejor que lo mejor</p></div><div class="sec"><h4>Puente</h4><p>Pagaría primera fila por ver una cita nuestra<br>Y claro, la protegería con aloe y con canela</p></div><div class="sec coro"><h4>Coro final</h4><p>Y mira que no soy supersticioso<br>Planificado o ambicioso<br>Solo busco el amor<br>Escucha y tal vez me quede corto<br>Un encuentro de nosotros<br>En mi vida es lo mejor<br>Escucha, puede que me quede corto<br>Cada encuentro de nosotros<br>Es mejor que el anterior</p></div></div></details>
+<a class="btn" href="https://drive.google.com/file/d/1YbPJ-_vvKgUX3opocVRHCD6YVLlW3VMN/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Ver registro de propiedad intelectual</a></article><article class="card reveal" id="c2" style="--a:#d99a2b"><span class="num">02</span><h2>Dirá que sí</h2><p class="sub">Una invitación a soltar la duda y confiar.</p>
+<a class="play" href="https://drive.google.com/file/d/1wA7Xoz2eW1tVc-0c6i4-25a4TWpKP5nO/view" target="_blank" rel="noopener" aria-label="Escuchar el demo de Dirá que sí"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pt"><b>Escuchar el demo</b><small>Se abre el audio en Google Drive</small></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+<details><summary>Ver letra</summary><div class="lyr"><div class="sec"><h4>Estrofa</h4><p>Si es pa&#x27; ti va a llegar<br>Deja de mirar tanto hacia atrás<br>El viento va a tu favor,<br>Hay luz después de aquel apagón.<br>La llave viene en tu mente,<br>No dudes, déjala fluir<br>Lo bueno sí va a venir<br>Si va a venir</p></div><div class="sec"><h4>Pre-coro</h4><p>Pon la intención en tu pecho,<br>Mira hacia arriba, está hecho.</p></div><div class="sec coro"><h4>Coro</h4><p>Suelta la duda, ponte en pie,<br><em>Que si lo pides con fe, dirá que sí.</em><br>Todo se mueve por ti,<br><em>Que si lo dices con fe, dirá que sí.</em><br>Las puertas, seguro van a abrir,<br><em>Que si lo sientes con fe, dirá que sí.</em><br>¡Siente, vive, ya estás aquí!<br><em>Que si lo vibras con fe, dirá que sí.</em></p></div><div class="sec coro"><h4>Coro</h4><p>Suelta la duda, ponte en pie,<br><em>Que si lo pides con fe, dirá que sí.</em><br>Todo se mueve por ti,<br><em>Que si lo dices con fe, dirá que sí.</em><br>La puerta, seguro se va a abrir,<br><em>Que si lo sientes con fe, dirá que sí.</em><br>¡Siente, vive, ya estás aquí!<br><em>Que si lo vibras con fe, dirá que sí.</em></p></div><div class="sec"><h4>Final</h4><p>— Dirá que sí... (¡Aja!)<br>— Si le hablas con el corazón...<br>— Dirá que sí...<br>— ¡Tenlo por seguro!<br>— ¡Dirá que YES!</p></div></div></details>
+<a class="btn" href="https://drive.google.com/file/d/1B0jXzvp71DoO-DeUqq2HLNjmrG49yti4/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Ver registro de propiedad intelectual</a></article><article class="card reveal" id="c3" style="--a:#1f5f5b"><span class="num">03</span><h2>Sin amor</h2><p class="sub">Basada en un pasaje bíblico: 1 Corintios 13:1-7.</p><p class="nota">Basada en un pasaje bíblico (1 Corintios 13:1-7)</p>
+<a class="play" href="https://drive.google.com/file/d/1Y3K0GJlBDPFR2lEFz8zgPcdtwmOenksL/view" target="_blank" rel="noopener" aria-label="Escuchar el demo de Sin amor"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pt"><b>Escuchar el demo</b><small>Se abre el audio en Google Drive</small></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+<details><summary>Ver letra</summary><div class="lyr"><div class="sec"><h4>Estrofa 1</h4><p>Si yo hablase lenguas extrañas y no tengo amor<br>Si tuviese don de profecía y no tengo amor<br>Si tuviese toda la fe, y no tengo amor<br>Si entregase mi cuerpo para ser quemado, y no tengo amor<br>De nada me sirve</p></div><div class="sec coro"><h4>Coro</h4><p>El amor es benigno, es sufrido<br>No se envanece, no hace nada indebido<br>No busca lo suyo<br>No se irrita, no guarda rencor<br>Todo lo da</p></div><div class="sec"><h4>Estrofa 2</h4><p>Si repartiese todos mis bienes y no tengo amor<br>Si entendiese toda ciencia y misterios y no tengo amor<br>Si mi fe moviera los montes y no tengo amor<br>Haga lo que haga, pero sin amor<br>Sería metal que resuena</p></div><div class="sec"><h4>Puente</h4><p>El amor, si es amor, no deja de ser<br>Todo lo sufre, todo lo da<br>Todo lo espera</p></div></div></details>
+<a class="btn" href="https://drive.google.com/file/d/1rh7v7ksP5R-Q0Z4QFf4PGN4oDUA_bDS5/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Ver registro de propiedad intelectual</a></article><article class="card reveal" id="c4" style="--a:#7a4fa0"><span class="num">04</span><h2>Benji</h2><p class="sub">Pop latino sobre lanzarse al vacío por alguien que ni sabe tu nombre.</p>
+<a class="play" href="https://drive.google.com/file/d/1Z-DakVsPqD0rtzv_eHmfIM9UsozHcj7n/view" target="_blank" rel="noopener" aria-label="Escuchar el demo de Benji"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pt"><b>Escuchar el demo</b><small>Se abre el audio en Google Drive</small></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+<details><summary>Ver letra</summary><div class="lyr"><div class="sec"><h4>Estrofa 1</h4><p>Aquí va latiendo<br>Sin hacer ningún ruido<br>Bailando por dentro<br>Y yo, tipo tranquilo</p></div><div class="sec"><h4>Estrofa 2</h4><p>No sabes mi nombre<br>El tuyo ya es mío<br>A veces me miras<br>Me dejas perdido</p></div><div class="sec"><h4>Pre-coro</h4><p>Y no es cuento<br>Que un corazón convencido<br>Se canse de imaginarte<br>Y quiera decirlo en vivo</p></div><div class="sec coro"><h4>Coro</h4><p>Me lanzo en benji, ben ben yi yi<br>Miedos en modo bajito, ben ben yi yi<br>No sé si hay suelo o cielo, ben ben yi yi<br>Por ti me pongo creativo<br>Me tiro en benji, ben ben yi yi<br>Y no sé si vas conmigo, ben ben yi yi<br>Y si duele, que duela, ben ben yi yi<br>Pero que duela bonito</p></div><div class="sec"><h4>Puente</h4><p>Aunque nunca hablamos<br>Sé que me echas ojitos<br>Uno, dos, tres, bebé<br>Lánzate conmigo</p></div><div class="sec"><h4>Final</h4><p>Ojalá llueva este finde<br>pa&#x27; quedarme contigo</p></div></div></details>
+<a class="btn" href="https://drive.google.com/file/d/1yEcXzIBQ3B6RviumyHmIIxYBEo1FAHkT/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Ver registro de propiedad intelectual</a></article><article class="card reveal" id="c5" style="--a:#2f6fb0"><span class="num">05</span><h2>Segunda cita</h2><p class="sub">Una promesa de empezar de nuevo: la segunda cita como primera.</p>
+<a class="play" href="https://drive.google.com/file/d/11awCNEYdaElGA8xSW2tDCY22Q8pcfInQ/view" target="_blank" rel="noopener" aria-label="Escuchar el demo de Segunda cita"><span class="pb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="pt"><b>Escuchar el demo</b><small>Se abre el audio en Google Drive</small></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a>
+<details><summary>Ver letra</summary><div class="lyr"><div class="sec"><h4>Estrofa</h4><p>Al tiempo decir, date un poco de prisa<br>Que venga pronto, que llegue el momento<br>Acercarlo todo a esa segunda cita<br>Cambiar <em>entero</em> aquel primer intento<br>Cierro filas a detalles falsos<br>Precavido trazo un magnífico plan<br>Negocié sincero un mayo este marzo<br>Suerte y destino conspirando están</p></div><div class="sec coro"><h4>Coro</h4><p>Nuestra segunda cita será la primera<br>Nuestra segunda cita será la bandera<br>Hallazgo, conquista, mirada certera<br>Eterna, bonita, segura, ligera<br>Nuestra segunda cita será un buen comienzo<br>Nuestra segunda cita será un blanco lienzo<br>Llenarlo de historias, sonrisas, momentos,<br>proyectos, recuerdos perfectos</p></div><div class="sec"><h4>Puente</h4><p>El tiempo y su lenta justicia a mis ganas de verte<br>Y yo declaro guerra al mientras tanto<br>Vivirte más es mi cita de suerte<br>Mantengo en estrés a todos mis santos</p></div></div></details>
+<a class="btn" href="https://drive.google.com/file/d/13_v5Zctv-tL1OEi6oiJRiG2NQDMaGIiI/view" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3zm-1 14-3.5-3.5 1.4-1.4L11 13.2l4.1-4.1 1.4 1.4L11 16z"/></svg>Ver registro de propiedad intelectual</a></article></main>
+<footer><h3>Juan Ferrer</h3>
+<div class="ct"><a href="tel:+34603514091"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+34 603 514 091</a>
+<a href="https://instagram.com/el_letrista" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="#e9b8a9"/></svg>@el_letrista</a></div><p class="ia">Nota: solo los demos están hechos con IA.</p></footer>
+<script>
+(function(){var c=document.querySelectorAll('.card'),a=document.querySelectorAll('nav a');
+if(!('IntersectionObserver' in window)){c.forEach(function(x){x.classList.add('in')});return}
+var r=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in')}})},{threshold:.08});
+var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){a.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+c.forEach(function(x){r.observe(x);o.observe(x)})})();
+</script></body></html>
